@@ -1,0 +1,29 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(82, 88, 85);
+}
+.navbar h2{
+    color: rgb(159, 211, 211);
+    font-size: 30px;
+    margin: 10px;
+    padding: 10px;
+
+}
+.navbar p{
+    color: rgb(159, 211, 211);
+    font-size: 20px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.navbar button{
+    background-color: rgb(209, 118, 212);
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid rgb(148, 9, 148);
+    border-radius: 20px;
+    color:blanchedalmond;
+    font-size: 20px;
+}

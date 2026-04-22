@@ -1,0 +1,11 @@
+@import "tailwindcss";
+/* Reset */
+
+#right::-webkit-scrollbar{
+    display: none;
+}
+
+#right1::-webkit-scrollbar{
+    display: none;
+    scrollbar-width: none;
+}
